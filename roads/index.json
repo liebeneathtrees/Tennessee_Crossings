@@ -1,0 +1,101 @@
+{
+ "v": 1,
+ "updated": "2026-12-10",
+ "area": [
+  -87.529,
+  34.719,
+  -83.48,
+  36.682
+ ],
+ "source": "USDA Forest Service (CC BY 4.0)",
+ "forests": [
+  {
+   "forest": "Chattahoochee-Oconee National Forests",
+   "slug": "chattahoochee-oconee",
+   "files": {
+    "open": {
+     "file": "chattahoochee-oconee-open.json",
+     "roads": 210,
+     "bytes": 68762
+    },
+    "closed": {
+     "file": "chattahoochee-oconee-closed.json",
+     "roads": 129,
+     "bytes": 25945
+    }
+   },
+   "bbox": [
+    -85.18842,
+    34.66353,
+    -83.44915,
+    35.01777
+   ]
+  },
+  {
+   "forest": "Cherokee National Forest",
+   "slug": "cherokee",
+   "files": {
+    "open": {
+     "file": "cherokee-open.json",
+     "roads": 259,
+     "bytes": 67068
+    },
+    "closed": {
+     "file": "cherokee-closed.json",
+     "roads": 537,
+     "bytes": 90724
+    }
+   },
+   "bbox": [
+    -84.69086,
+    34.9881,
+    -84.02739,
+    35.5334
+   ]
+  },
+  {
+   "forest": "Daniel Boone National Forest",
+   "slug": "daniel-boone",
+   "files": {
+    "open": {
+     "file": "daniel-boone-open.json",
+     "roads": 39,
+     "bytes": 11378
+    },
+    "closed": {
+     "file": "daniel-boone-closed.json",
+     "roads": 54,
+     "bytes": 7378
+    }
+   },
+   "bbox": [
+    -84.77619,
+    36.59249,
+    -84.16006,
+    36.6925
+   ]
+  },
+  {
+   "forest": "National Forests in North Carolina",
+   "slug": "north-carolina",
+   "files": {
+    "open": {
+     "file": "north-carolina-open.json",
+     "roads": 205,
+     "bytes": 61606
+    },
+    "closed": {
+     "file": "north-carolina-closed.json",
+     "roads": 485,
+     "bytes": 128542
+    }
+   },
+   "bbox": [
+    -84.29339,
+    34.99256,
+    -83.46216,
+    35.46129
+   ]
+  }
+ ]
+}
