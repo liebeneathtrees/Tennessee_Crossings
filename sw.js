@@ -1,4 +1,4 @@
-/* Service worker for the Tennessee Crossing Trip Planner (built from the Trip Planner Starter Kit 1.19.0).
+/* Service worker for the Tennessee Crossing Trip Planner (built from the Trip Planner Starter Kit 1.20.0).
  *
  * Goal: with no signal, the planner opens, every card,
  * chapter, and trip works, and map areas the visitor looked at or chose to save still show.
